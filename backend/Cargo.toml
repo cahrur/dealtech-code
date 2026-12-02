@@ -20,7 +20,7 @@ tokio-stream = "0.1"
 futures-util = "0.3"
 
 # Database
-sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "uuid", "time", "json", "migrate"] }
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "uuid", "time", "json", "migrate"] }
 
 # Redis
 redis = { version = "0.25", features = ["tokio-comp", "connection-manager", "streams"] }
